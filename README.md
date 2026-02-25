@@ -1,5 +1,7 @@
 ## Hello,
+
 ### My name is Boden Driscoll and I am a current junior at St Lawrence University studying Statistics and Economics. I am interested in applying myself in data analytics for a future role. 
+
 
 <!--
 **BodenDriscoll/BodenDriscoll** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
